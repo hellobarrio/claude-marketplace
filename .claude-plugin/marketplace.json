@@ -1,0 +1,22 @@
+{
+  "name": "hellobarrio",
+  "owner": {
+    "name": "Hellobarrio SRL",
+    "email": "alessandro@hellobarrio.it"
+  },
+  "description": "Marketplace interno Hellobarrio — Claude Code plugins curati per il team",
+  "plugins": [
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers",
+        "ref": "main",
+        "sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7"
+      },
+      "description": "TDD, debugging sistematico, brainstorming socratico, skill authoring",
+      "category": "development",
+      "homepage": "https://github.com/obra/superpowers"
+    }
+  ]
+}
