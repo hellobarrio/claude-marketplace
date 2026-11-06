@@ -17,6 +17,12 @@
       "description": "TDD, debugging sistematico, brainstorming socratico, skill authoring",
       "category": "development",
       "homepage": "https://github.com/obra/superpowers"
+    },
+    {
+      "name": "hellobarrio-grafica",
+      "source": "./plugins/hellobarrio-grafica",
+      "description": "Revisione testi di menu, brochure e volantini: ortografia, coerenza, confronto con i testi del cliente",
+      "category": "productivity"
     }
   ]
 }

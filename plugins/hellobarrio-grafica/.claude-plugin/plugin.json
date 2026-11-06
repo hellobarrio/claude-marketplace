@@ -1,0 +1,9 @@
+{
+  "name": "hellobarrio-grafica",
+  "version": "1.0.0",
+  "description": "Strumenti per i lavori di grafica hellobarrio: revisione testi di menu, brochure e volantini prima della stampa",
+  "author": {
+    "name": "Hellobarrio SRL",
+    "email": "alessandro@hellobarrio.it"
+  }
+}
